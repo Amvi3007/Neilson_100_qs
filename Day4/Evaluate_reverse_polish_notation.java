@@ -1,7 +1,6 @@
 package Day4;
 
 import java.util.Stack;
-import java.lang.*;
 
 public class Evaluate_reverse_polish_notation {
     public static int evalRPN(String[] tokens){

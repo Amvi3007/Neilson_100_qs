@@ -1,4 +1,3 @@
-import java.util.*;
 import java.lang.Math;
 
 public class Trapping_Rain_Water {
